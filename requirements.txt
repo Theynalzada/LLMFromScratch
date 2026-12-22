@@ -3,7 +3,7 @@
 
 torch==2.14.1
 tiktoken==0.14.0
-transformers==5.18.0
+transformers==5.25.0
 numpy==2.5.2
 PyYAML==6.0.3
 ipykernel==7.4.0
